@@ -1,0 +1,23 @@
+{
+  "name": "SiteJS_Backend",
+  "version": "1.0.0",
+  "description": "back-end part",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SkrillK/SiteJS_Backend.git"
+  },
+  "author": "Jane",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SkrillK/SiteJS_Backend/issues"
+  },
+  "homepage": "https://github.com/SkrillK/SiteJS_Backend#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.16.0"
+  }
+}
